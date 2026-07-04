@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Login.html</title>
+</head>
+<body>
+    <div id="errorpage">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <h2 id="Failhead">Login Failed!!</h2>
+        <button id="failbtn">Try Again!</button>
+    </div>
+    <div class="main">
+        <img src="mainimage.jpeg" alt="" width="40" id="myimg1">
+        <form action="#" id="form">
+          <div class="place">
+            <img src="ekart.png" alt="#" width="90" id="logo">
+            <div class="Myplace">
+                <h1>Welcome Back</h1>
+                <p id="simple">Please login to your account</p>
+            </div>
+            <div class="f-control">
+                <input type="text" id="phoneNo" placeholder="Mobile Number" maxlength="10">
+                <p id="error1"></p>
+            </div>
+            <div class="f-control">
+                <input type="password" id="pass" placeholder="Password" maxlength="10">
+                <i class="fa-regular fa-eye" id="Passeye"></i>
+                <i class="fa-solid fa-eye-slash" id="Passeye2"></i>
+                <p id="error2"></p>
+            </div>
+            <p class="para">Forgot password?</p>
+            <button type="submit" id="btn" onclick="Login()">Login</button>
+            <div class="divide">
+                <p>Or Login With</p>
+            </div>
+            <div class="btnplace">
+                <button id="goog"><img src="googlesearch.png" alt="#" width="17">Google</button>
+                <button id="face"><img src="facebooklogo.png" alt="#" width="19"><p class="face1">Facebook</p></button>
+            </div>
+            <div class="last">
+                <p class="sign">Don't have an account?</p>
+                <a href="#" id="Pop">Signup</a>
+            </div>
+          </div>
+        </form>
+    </div>
+    <script src="hello.js"></script>
+</body>
+</html>

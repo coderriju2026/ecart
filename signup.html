@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="signup.css">
+    <title>Signup.html</title>
+</head>
+<body>
+    <div class="mainpage">
+        <img src="mainimage.jpeg" alt="#" id="leadimage" width="40">
+        <form action="#" id="formpage">
+            <div class="content">
+                <img src="ekart.png" alt="#" id="logo" width="100">
+                <h1 class="heading">Signup Form</h1>
+                <p class="headline">Please signup to your account</p>
+            </div>
+            <div class="form-control">
+                <input type="text" id="user" placeholder="Name" maxlength="20">
+                <p id="nameError"></p>
+            </div>
+            <div class="form-control">
+                <input type="text" id="phone" placeholder="Mobile Number" maxlength="10">
+                <p id="phoneError"></p>
+            </div>
+            <div class="form-control">
+                <input type="password" id="pass" placeholder="Password" maxlength="10">
+                <i class="fa-regular fa-eye" id="Passeye"></i>
+                <i class="fa-solid fa-eye-slash" id="Passeye2"></i>
+                <p id="passError"></p>
+            </div>
+            <div class="form-control">
+                <input type="password" id="conpass" placeholder="Confirm password" maxlength="10">
+                <p id="conpassError"></p>
+            </div>
+            <div class="count">
+                <img src="loading-arrow.png" alt="#" id="load" onclick="counter()" width="30">
+                <p id="countpara"></p>
+            </div>
+            <div class="mainswitch">
+            <input type="text" id="Myinp" placeholder="Security Code" maxlength="4">
+            <button type="submit" id="Mainbtn" onclick="Mysubmit()">Submit</button>
+            </div>
+            <div class="text">
+                <p>Already have an account?</p>
+                <a href="#" id="logto">Login</a>
+            </div>
+        </form>
+    </div>
+    <script src="signup.js"></script>    
+</body>
+</html>

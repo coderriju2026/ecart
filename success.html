@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success</title>
+    <style>
+        .container{
+            width: 598px;
+            height: 309px;
+            border: 2px solid gray;
+            text-align: center;
+            margin: 70px auto;
+            padding: 10px 0px 50px 0px;
+            background-color: aliceblue;
+            border-radius: 18px;
+            box-shadow: 1px 1px 18px 7px;
+        }
+        body{
+            background-image: linear-gradient(to left, skyblue, navy);
+        }
+        .logo{
+            margin-top: 50px;
+            width: 80px;
+        }
+        .menu{
+            font-size: 39px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: green;
+        }
+        .para{
+            color: gray;
+            font-size: 18px;
+        }
+        #sucbtn{
+            cursor: pointer;
+            padding: 10px 20%;
+            margin-top: 15px;
+            background-color: #081b29;
+            color: aliceblue;
+            border: none;
+            border-radius: 14px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="security.png" alt="#" width="70" class="logo">
+        <div class="main">
+        <h1 class="menu">Login Successfull!!!</h1>
+        <p class="para">Your login is successfully done!</p>
+        </div>
+        <button id="sucbtn">Back</button>
+    </div>
+    <script>
+        document.getElementById("sucbtn").addEventListener("click", function(){
+            window.close("success.html");
+        })
+    </script>
+</body>
+</html>
