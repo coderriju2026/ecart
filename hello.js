@@ -43,7 +43,7 @@ function Login(){
         return decision = false;
     }
     else if(Password.value.length < 6){
-        error2.innerText = "Password is minimum atleast 6 digit!";
+        error2.innerText = "Password should begit minimum atleast 6 digit!";
         return decision = false;
     }
     else if(Password.value.length > 8){
